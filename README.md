@@ -2,11 +2,11 @@
 
 AUGUST 《大図書館の羊飼い ～放課後しっぽデイズ～》 2013년 일본어 Windows DVD판(BGI 1.580.1)용 한국어 패치입니다. 시나리오 3,217줄과 선택지, 시스템 문구, 그래픽을 한국어로 옮겼습니다. 실행하려면 원본 게임이 필요합니다.
 
-**[패치 ZIP 다운로드](https://github.com/sirecoymarsh/daitoshokan-shippo-days-korean-patch/releases/download/dvd-ko-20261215/ShippoDays-KO-DVD-20261215.zip)** · [Transfer.it 미러](https://transfer.it/t/v2Ic9YgmEYqa) · [릴리스 기록](https://github.com/sirecoymarsh/daitoshokan-shippo-days-korean-patch/releases)
+**[패치 ZIP 다운로드](https://github.com/sirecoymarsh/daitoshokan-shippo-days-korean-patch/releases/download/dvd-ko-20261215/ShippoDays-KO-DVD-20261215.zip)** · [Transfer.it 미러](https://transfer.it/t/lMGveO4DgQrS) · [릴리스 기록](https://github.com/sirecoymarsh/daitoshokan-shippo-days-korean-patch/releases)
 
 ## 설치와 실행
 
-1. ZIP을 풉니다. 일본어 원본 게임 폴더를 `패치 적용.cmd` 위로 끌어다 놓습니다. 더블클릭한 뒤 폴더 경로를 붙여 넣어도 됩니다. 압축을 푼 폴더 안에 `패치 결과` 폴더가 생깁니다.
+1. ZIP을 풉니다. 일본어 원본 게임 폴더를 `패치 적용.cmd` 위로 끌어다 놓습니다. 더블클릭한 뒤 그 폴더의 `BGI.exe`를 골라도 됩니다. 압축을 푼 폴더 안에 `패치 결과` 폴더가 생깁니다.
 2. 게임 설치 폴더를 복사해 두고, `패치 결과` 안의 파일을 모두 그 사본에 덮어씁니다.
 3. 사본의 `ShippoDaysKR.exe`로 게임을 시작합니다.
 
@@ -30,7 +30,7 @@ AUGUST 《大図書館の羊飼い ～放課後しっぽデイズ～》 2013년 
 
 ## 파일 확인
 
-`ShippoDays-KO-DVD-20261215.zip` · 105,899,214바이트  
-SHA-256 `086b68da07ad200b25322ed7ec86348156c09358ea5cb1b9554f082d52826bcb`
+`ShippoDays-KO-DVD-20261215.zip` · 105,900,597바이트  
+SHA-256 `453a16fd4772c7157094f844db5b3466ea408a63fce86eeba8b7582c1de9476f`
 
 번역과 그래픽 한국어화, 패치 통합은 Codex가 맡았습니다. VNTranslationTools, Noto Sans CJK, Noto Serif KR, DXVK의 라이선스 문서는 패치 결과에 함께 들어 있습니다.
