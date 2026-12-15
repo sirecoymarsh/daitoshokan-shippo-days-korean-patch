@@ -2,7 +2,7 @@
 
 AUGUST 《大図書館の羊飼い ～放課後しっぽデイズ～》 2013년 일본어 Windows DVD판(BGI 1.580.1)용 한국어 패치입니다. 시나리오 3,217줄과 선택지, 시스템 문구, 그래픽을 한국어로 옮겼습니다. 실행하려면 원본 게임이 필요합니다.
 
-**[패치 ZIP 다운로드](https://github.com/sirecoymarsh/daitoshokan-shippo-days-korean-patch/releases/download/dvd-ko-20261215/ShippoDays-KO-DVD-20261215.zip)** · [Transfer.it 미러](https://transfer.it/t/lMGveO4DgQrS) · [릴리스 기록](https://github.com/sirecoymarsh/daitoshokan-shippo-days-korean-patch/releases)
+**지금은 내려받을 수 없습니다.** 게임 화면이 검게만 나오는 문제가 있어 2026-12-15에 배포를 멈췄습니다. 고친 뒤 다시 올립니다.
 
 ## 설치와 실행
 
@@ -28,9 +28,6 @@ AUGUST 《大図書館の羊飼い ～放課後しっぽデイズ～》 2013년 
 
 엔진에 들어 있는 일부 오류 문구는 일본어로 남아 있습니다.
 
-## 파일 확인
-
-`ShippoDays-KO-DVD-20261215.zip` · 105,900,597바이트  
-SHA-256 `453a16fd4772c7157094f844db5b3466ea408a63fce86eeba8b7582c1de9476f`
+## 제작
 
 번역과 그래픽 한국어화, 패치 통합은 Codex가 맡았습니다. VNTranslationTools, Noto Sans CJK, Noto Serif KR, DXVK의 라이선스 문서는 패치 결과에 함께 들어 있습니다.
