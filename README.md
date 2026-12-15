@@ -2,7 +2,7 @@
 
 AUGUST 《大図書館の羊飼い ～放課後しっぽデイズ～》 2013년 일본어 Windows DVD판(BGI 1.580.1)용 한국어 패치입니다. 시나리오 3,217줄과 선택지, 시스템 문구, 그래픽을 한국어로 옮겼습니다. 실행하려면 원본 게임이 필요합니다.
 
-**[패치 ZIP 다운로드](https://github.com/sirecoymarsh/daitoshokan-shippo-days-korean-patch/releases/download/dvd-ko-20261215/ShippoDays-KO-DVD-20261215.zip)** · [Transfer.it 미러](https://transfer.it/t/Ss2ctzABjRCb) · [릴리스 기록](https://github.com/sirecoymarsh/daitoshokan-shippo-days-korean-patch/releases)
+**[패치 ZIP 다운로드](https://github.com/sirecoymarsh/daitoshokan-shippo-days-korean-patch/releases/download/dvd-ko-20261215/ShippoDays-KO-DVD-20261215.zip)** · [Transfer.it 미러](https://transfer.it/t/v2Ic9YgmEYqa) · [릴리스 기록](https://github.com/sirecoymarsh/daitoshokan-shippo-days-korean-patch/releases)
 
 ## 설치와 실행
 
@@ -10,7 +10,7 @@ AUGUST 《大図書館の羊飼い ～放課後しっぽデイズ～》 2013년 
 2. 게임 설치 폴더를 복사해 두고, `패치 결과` 안의 파일을 모두 그 사본에 덮어씁니다.
 3. 사본의 `ShippoDaysKR.exe`로 게임을 시작합니다.
 
-게임 폴더에 `HoukagoShippoDays`라는 16바이트 파일이 있으면 원본 게임도 창이 뜬 직후 종료합니다. DVD 내용을 그대로 복사한 폴더가 이런 경우입니다. 설치 프로그램으로 설치한 폴더에 적용하세요.
+게임 폴더에 `HoukagoShippoDays`라는 16바이트 파일이 있으면 원본 게임도 창이 뜬 직후 종료합니다. DVD 내용을 그대로 복사한 폴더가 이런 경우입니다. `ShippoDaysKR.exe`가 이 경우를 알려 주며, 그 파일을 다른 곳으로 옮기면 실행됩니다.
 
 일본어 로캘이 필요합니다. 시스템 로캘이 일본어가 아니면 [Locale Emulator](https://github.com/xupefei/Locale-Emulator)를 준비하세요. 처음 실행할 때 `LEProc.exe`의 위치를 묻고, 한 번 고르면 기억합니다.
 
@@ -30,7 +30,7 @@ AUGUST 《大図書館の羊飼い ～放課後しっぽデイズ～》 2013년 
 
 ## 파일 확인
 
-`ShippoDays-KO-DVD-20261215.zip` · 105,898,896바이트  
-SHA-256 `4c2ebc631bebfb0f4d4b39a1424140210f66a05f873b5c43c636485951203cb0`
+`ShippoDays-KO-DVD-20261215.zip` · 105,899,214바이트  
+SHA-256 `086b68da07ad200b25322ed7ec86348156c09358ea5cb1b9554f082d52826bcb`
 
 번역과 그래픽 한국어화, 패치 통합은 Codex가 맡았습니다. VNTranslationTools, Noto Sans CJK, Noto Serif KR, DXVK의 라이선스 문서는 패치 결과에 함께 들어 있습니다.
